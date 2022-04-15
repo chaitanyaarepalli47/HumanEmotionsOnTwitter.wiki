@@ -16,4 +16,9 @@ Sprint-2
 Our Velocity for the second sprint is 6 because
 1. We got 2 points for designing a search bar that takes input from the user and passes it to the back end
 2. We got 2 points for preparing a dataset that is used to train the desired model.
+
+Sprint-3
+Our Velocity for Third sprint is 5
+1. We got 3 points because we are able to analyze the personality of people who can be fun
+2. We were able to get personality of other people with in minimum time 
 3. We got 2 points for designing an intelligent model that can analyze the personality of a person based on historic tweets.
